@@ -14,4 +14,5 @@
     <color name="clipYellow">#FACC15</color>
     <color name="gridLine">#333A45</color>
     <color name="barLine">#5B6572</color>
+    <color name="ic_launcher_background">#17181C</color>
 </resources>
