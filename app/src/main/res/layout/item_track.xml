@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="150dp"
+    android:layout_height="match_parent"
+    android:background="@color/panel"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/trackName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="@string/untitled"
+        android:textColor="@color/text"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/waveBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SAW" />
+
+    <SeekBar
+        android:id="@+id/volumeBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="80" />
+
+    <ToggleButton
+        android:id="@+id/muteBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="M"
+        android:textOff="M"
+        android:textOn="M" />
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MiniDAW Studio</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_open">Buka</string>
+    <string name="action_demo">Lagu Contoh</string>
+    <string name="action_about">Tentang</string>
+    <string name="play">Play</string>
+    <string name="stop">Stop</string>
+    <string name="metronome">Metronome</string>
+    <string name="tap_tempo">Tap</string>
+    <string name="bpm">BPM</string>
+    <string name="add_track">+ Track</string>
+    <string name="piano_roll">Piano Roll</string>
+    <string name="export_wav">Export WAV</string>
+    <string name="export_midi">Export MIDI</string>
+    <string name="delete_note">Hapus Not</string>
+    <string name="done">Selesai</string>
+    <string name="preview">Preview</string>
+    <string name="untitled">Tanpa Judul</string>
+</resources>
